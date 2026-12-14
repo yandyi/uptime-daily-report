@@ -1,0 +1,5 @@
+timestamp,url,status,status_code,latency_ms,error
+2026-01-01T15:58:00Z,https://example.org,up,200,85,
+2026-01-01T15:59:00Z,https://example.org,down,503,30,503
+2026-01-01T16:00:00Z,https://example.org,down,503,20,503
+2026-01-01T16:01:00Z,https://example.org,up,200,120,
